@@ -1,0 +1,22 @@
+Welcome to the Server!
+Please read and accept the rules below before playing.
+
+1. Be Respectful
+Treat all players and staff with kindness. Harassment, hate speech, slurs, discrimination, and toxic behavior are strictly prohibited.
+
+2. No Griefing or Stealing
+Do not destroy, modify, or take from another player's builds, chests, or land without their explicit permission.
+
+3. Fair Play Only
+Hacked clients, X-ray texture packs, auto-clickers, duping, and exploiting bugs are not allowed. Performance and visual mods (like Sodium or minimaps without cave/entity radar) are fine.
+
+4. Keep Chat Clean
+Avoid spamming, excessive caps, advertising other servers, or sharing personal/private information (doxxing). Keep topics appropriate for all ages.
+
+5. Respect the World
+Do not build lag machines, leave floating trees, or intentionally ruin the landscape near spawn and community areas.
+
+6. Listen to Staff
+Follow instructions from moderators and admins. If you have an issue with a decision, appeal it respectfully on our Discord rather than arguing in public chat.
+
+By clicking Acknowledge, you agree to follow these rules. Breaking them may result in a warning, mute, kick, or ban.

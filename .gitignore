@@ -1,16 +1,15 @@
-# Compiled class file
-*.class
+# Minecraft Specific Files
+eula.txt
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+usercache.json
 
 # Log file
 *.log
 
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
+# Package Files
 *.jar
 *.war
 *.nar
@@ -19,6 +18,12 @@
 *.tar.gz
 *.rar
 
+# BlueJ files
+*.ctxt
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+# Compiled class file
+*.class
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*

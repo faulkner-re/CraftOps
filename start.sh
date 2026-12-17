@@ -23,5 +23,5 @@ exec java \
   -XX:SurvivorRatio=32 \
   -Dusing.aikars.flags=https://mcflags.emc.gs \
   -Daikars.new.flags=true \
-  -jar /home/$USER/RapidMC/prod_server.jar \
+  -jar /home/$USER/GitHub/CraftOps/prod_server.jar \
   --nogui

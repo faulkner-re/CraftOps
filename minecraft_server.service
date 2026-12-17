@@ -5,10 +5,10 @@ After=network.target
 [Service]
 Type=simple
 User=matt
-WorkingDirectory=/home/$USER/RapidMC
+WorkingDirectory=/home/$USER/GitHub/CraftOps
 
-ExecStart=/home/matt/HomeMC/start.sh
-ExecStop=/home/matt/HomeMC/stop.sh
+ExecStart=/home/$USER/GitHub/CraftOps/start.sh
+ExecStop=/home/$USER/GitHub/CraftOps/stop.sh
 
 Restart=on-failure
 RestartSec=10
