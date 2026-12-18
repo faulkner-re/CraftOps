@@ -12,6 +12,7 @@ ExecStop=/home/$USER/GitHub/CraftOps/stop.sh
 
 Restart=on-failure
 RestartSec=10
+TimeoutStopSec=90
 
 StandardOutput=journal
 StandardError=journal
