@@ -21,3 +21,18 @@ sudo systemctl daemon-reload
 sudo systemctl enable minecraft_server
 sudo systemctl start minecraft_server
 ```
+
+### Updating the Server JAR
+
+Run the interactive updater from the repo directory. It downloads the chosen Mojang or Paper release, verifies it, and installs it as `prod_server.jar`:
+
+```shell
+python3 get_new_jar.py
+sudo systemctl restart minecraft_server
+```
+
+The previous JAR is kept as `prev_server.jar` for rollback:
+
+```shell
+cp prev_server.jar prod_server.jar && sudo systemctl restart minecraft_server
+```
