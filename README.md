@@ -36,3 +36,7 @@ The previous JAR is kept as `prev_server.jar` for rollback:
 ```shell
 cp prev_server.jar prod_server.jar && sudo systemctl restart minecraft_server
 ```
+
+### Community
+
+Join the [Discord](https://discord.gg/ge6necsyxR).
