@@ -40,3 +40,7 @@ cp prev_server.jar prod_server.jar && sudo systemctl restart minecraft_server
 ### Community
 
 Join the [Discord](https://discord.gg/ge6necsyxR).
+
+## License
+
+CraftOps is source-available under the [MIT License with the Commons Clause](LICENSE). You may use it to run your own servers, change it, and share it for free. You may not sell it, or charge others for hosting or supporting it.
